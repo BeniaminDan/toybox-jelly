@@ -1,0 +1,14 @@
+{
+    "name": "jelly",
+    "private": true,
+    "description": "Little jelly creatures that drop, squash, wobble and pile up. Grab one and fling it at the others.",
+    "type": "module",
+    "scripts": {
+        "postinstall": "node -e \"require('fs').cpSync('node_modules/toybox-kit/src', 'public/vendor/toybar', { recursive: true })\"",
+        "start": "npx serve public",
+        "test": "node --test"
+    },
+    "dependencies": {
+        "toybox-kit": "0.2.1"
+    }
+}

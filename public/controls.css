@@ -1,0 +1,25 @@
+/* Jelly's own pieces inside the toolbar (menu headings). They live in the toolbar's shadow
+   root, so they use its colours (--fg, --edge-soft...). */
+
+.menu-heading {
+    align-self: stretch;
+    margin: 10px 0 0;
+    padding-top: 12px;
+    border-top: 1px solid var(--edge-soft);
+    color: var(--fg);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.row:first-child > .menu-heading {
+    margin-top: 0;
+    padding-top: 2px;
+    border-top: 0;
+}
+
+/* Long choices (looks) wrap onto a second line on narrow phones. The highlight behind the
+   chosen one is only measured again when the row changes size, so wrapping waits until the
+   font has loaded (see toy-bar.js). */
+.sheet .modes {
+    flex-wrap: var(--choices-wrap, nowrap);
+}
